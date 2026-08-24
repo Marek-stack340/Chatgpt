@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register — HFS IT ACADEMY</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <a class="logo" href="index.html">🎓 HFS IT ACADEMY</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html" class="nav-btn">Sign In</a>
+  </nav>
+</header>
+
+<!-- Register Page -->
+<div class="auth-page">
+  <div class="auth-card" style="max-width:500px;">
+    <div class="logo-area">
+      <div class="logo-icon">🚀</div>
+      <h2>Create Your Account</h2>
+      <p>Join HFS IT ACADEMY — it's completely free!</p>
+    </div>
+
+    <form id="registerForm" novalidate>
+      <!-- Name row -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" placeholder="John" autocomplete="given-name"/>
+          <div class="error-msg" id="firstNameError"></div>
+        </div>
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" placeholder="Doe" autocomplete="family-name"/>
+          <div class="error-msg" id="lastNameError"></div>
+        </div>
+      </div>
+
+      <!-- Username -->
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="coolstudent123" autocomplete="username"/>
+        <div class="error-msg" id="usernameError"></div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@example.com" autocomplete="email"/>
+        <div class="error-msg" id="emailError"></div>
+      </div>
+
+      <!-- Role -->
+      <div class="form-group">
+        <label for="role">I am a…</label>
+        <select id="role">
+          <option value="">Select your role</option>
+          <option value="student">🎓 Student</option>
+          <option value="teacher">👩‍🏫 Teacher / Instructor</option>
+          <option value="parent">👨‍👩‍👧 Parent</option>
+          <option value="other">🌟 Other</option>
+        </select>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="password">Password</label>
+        <div class="input-icon-wrap">
+          <input type="password" id="password" placeholder="Min. 8 characters" autocomplete="new-password"/>
+          <button type="button" class="toggle-pw" title="Show/hide password">👁️</button>
+        </div>
+        <div class="strength-bar"><div class="strength-fill" id="strengthFill"></div></div>
+        <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.3rem;">
+          Strength: <span id="strengthLabel">—</span>
+        </div>
+        <div class="error-msg" id="passwordError"></div>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="input-icon-wrap">
+          <input type="password" id="confirmPassword" placeholder="Repeat password" autocomplete="new-password"/>
+          <button type="button" class="toggle-pw" title="Show/hide password">👁️</button>
+        </div>
+        <div class="error-msg" id="confirmPasswordError"></div>
+      </div>
+
+      <!-- Terms -->
+      <div class="form-group">
+        <div class="checkbox-group">
+          <input type="checkbox" id="terms"/>
+          <label for="terms">
+            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-full">🎓 Create Account</button>
+    </form>
+
+    <div class="divider">or sign up with</div>
+    <div class="social-btns">
+      <a href="#" class="btn-social">🔵 Google</a>
+      <a href="#" class="btn-social">🎮 Roblox</a>
+    </div>
+
+    <div class="auth-footer">
+      Already have an account? <a href="login.html">Sign in →</a>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"><span class="toast-icon"></span><span class="toast-msg"></span></div>
+<script src="script.js"></script>
+</body>
+</html>
