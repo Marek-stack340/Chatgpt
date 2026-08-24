@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>HFS IT ACADEMY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" id="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="HFS IT ACADEMY domov">
+          <span class="brand-mark">HFS</span>
+          <span>IT ACADEMY</span>
+        </a>
+        <nav aria-label="Hlavná navigácia">
+          <a href="#program">Program</a>
+          <a href="#ako-to-funguje">Ako to funguje</a>
+          <a href="#owner">Owner panel</a>
+        </nav>
+        <div class="header-actions">
+          <button class="secondary-button" id="open-signup" type="button">Sign up</button>
+          <button class="sign-in-button" id="open-login" type="button">Prihlásiť sa <span aria-hidden="true">↗</span></button>
+        </div>
+      </header>
+
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> IT KRÚŽOK / ROBLOX</p>
+          <h1>Tvor, kóduj<br />a objavuj <em>svet hier.</em></h1>
+          <p class="hero-text">Programuj, vytváraj hry a uč sa nové programy, ktoré ešte nepoznáš! V HFS IT ACADEMY buduješ svoje vlastné Roblox projekty, spoznáš základy kódovania a rozvíjaš tvorivé myslenie v bezpečnom, podporujúcom prostredí.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="hero-login" type="button">Vstúpiť do akadémie <span aria-hidden="true">→</span></button>
+            <button class="text-link-button" id="hero-signup" type="button">Zaregistrovať sa <span aria-hidden="true">↓</span></button>
+          </div>
+          <div class="hero-stats" aria-label="Informácie o krúžku">
+            <div><strong>8 - 14</strong><span>rokov</span></div>
+            <div><strong>60 min</strong><span>každé stretnutie</span></div>
+            <div><strong>100%</strong><span>v Roblox svete</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Náhľad Roblox herného sveta">
+          <div class="visual-label label-top">HFS // BUILD LAB</div>
+          <div class="game-window">
+            <div class="window-bar"><span></span><span></span><span></span><b>HFS ISLAND</b></div>
+            <div class="scene">
+              <div class="sun"></div>
+              <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+              <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+              <div class="island"></div>
+              <div class="tower"><i></i><i></i><i></i></div>
+              <div class="player"><div></div><i></i><b></b><em></em></div>
+              <div class="scene-ui">LEVEL 01 <span>BUILD MODE</span></div>
+            </div>
+          </div>
+          <div class="visual-label label-bottom"><span class="status-dot"></span> SERVER ONLINE <b>12 / 16</b></div>
+          <div class="floating-card"><span>Aktuálna misia</span><strong>Postav svoj prvý obby</strong><div><i></i><i></i><i></i><i></i></div></div>
+        </div>
+      </section>
+
+      <section class="program-section" id="program">
+        <div class="section-heading"><p class="eyebrow"><span></span> ČO ZAŽIJEŠ</p><h2>Od nápadu k vlastnej hre.</h2></div>
+        <div class="program-grid">
+          <article><span class="card-number">01</span><h3>Build lab</h3><p>Vytváraj mapy, prekážky a miesta, do ktorých sa budeš chcieť vracať.</p><span class="card-icon">⌘</span></article>
+          <article><span class="card-number">02</span><h3>Code quest</h3><p>Objavuj základy Lua cez skripty, ktoré oživia tvoj herný svet.</p><span class="card-icon">{ }</span></article>
+          <article><span class="card-number">03</span><h3>Squad play</h3><p>Spájaj nápady s tímom v bezpečnom súkromnom serveri akadémie.</p><span class="card-icon">✦</span></article>
+        </div>
+      </section>
+
+      <section class="steps-section" id="ako-to-funguje">
+        <div class="steps-image"></div>
+        <div class="steps-content"><p class="eyebrow"><span></span> ŽIADNE CALLOVANIE</p><h2>Hra je naše<br />miesto stretnutia.</h2><p>Po prihlásení dostaneš prístup do svojho hubu, rozpisu misií a nášho Roblox servera. Komunikujeme priamo v kontexte hry a tvorby.</p><ol><li><b>01</b> Prihlás sa do HFS hubu</li><li><b>02</b> Pripoj sa na súkromný server</li><li><b>03</b> Splň misiu a zdieľaj výsledok</li></ol></div>
+      </section>
+
+      <section class="owner-section" id="owner">
+        <div class="section-heading owner-heading"><p class="eyebrow"><span></span> PRE SUPERVISORA</p><h2>Owner panel len pre mňa.</h2></div>
+        <div class="owner-box">
+          <div>
+            <p>Vedenie a kontrola celého programu.</p>
+            <ul>
+              <li>Spravovanie študentov</li>
+              <li>Prehľad aktivít</li>
+              <li>Vývoj a kontrola serverov</li>
+            </ul>
+          </div>
+          <button class="primary-button" id="owner-login" type="button">Owner prístup <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="join-section" id="miesto"><p class="eyebrow"><span></span> READY PLAYER ONE?</p><h2>Tvoja ďalšia hra<br />môže začať dnes.</h2><button class="primary-button" id="join-login" type="button">Prihlásiť sa do hubu <span aria-hidden="true">→</span></button></section>
+    </main>
+
+    <div class="modal-backdrop" id="auth-modal" aria-hidden="true">
+      <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <button class="close-button" id="close-login" type="button" aria-label="Zavrieť okno">×</button>
+        <div class="modal-header">
+          <span class="brand-mark">HFS</span>
+          <p class="eyebrow"><span></span> MEMBER ACCESS</p>
+        </div>
+
+        <div class="auth-tabs" aria-label="Výber režimu">
+          <button class="tab-button is-active" type="button" data-tab="login">Prihlásenie</button>
+          <button class="tab-button" type="button" data-tab="signup">Registrácia</button>
+        </div>
+
+        <div class="auth-panel" id="login-panel">
+          <h2 id="auth-title">Vitaj späť.</h2>
+          <p>Prihlás sa do svojho priestoru akadémie.</p>
+          <form id="login-form">
+            <label>Prihlasovacie meno<input id="username" required autocomplete="username" placeholder="napr. alex" /></label>
+            <label>Heslo<input id="password" required type="password" autocomplete="current-password" placeholder="••••••••" /></label>
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button class="primary-button" type="submit">Pokračovať <span aria-hidden="true">→</span></button>
+          </form>
+          <small>Demo prístup: žiak = vytvorené konto cez registráciu. Owner = <b>owner</b> / <b>hfs2026</b>.</small>
+        </div>
+
+        <div class="auth-panel hidden" id="signup-panel">
+          <h2>Vytvor si účet.</h2>
+          <p>Registrácia je otvorená pre študentov a budúcich tvorcov.</p>
+          <form id="signup-form">
+            <label>Celé meno<input id="signup-name" required placeholder="Meno a priezvisko" /></label>
+            <label>Prihlasovacie meno<input id="signup-username" required placeholder="napr. alex_dev" /></label>
+            <label>E-mail<input id="signup-email" required type="email" placeholder="tvoje@email.com" /></label>
+            <label>Heslo<input id="signup-password" required type="password" placeholder="Min. 6 znakov" /></label>
+            <label>Potvrdiť heslo<input id="signup-confirm" required type="password" placeholder="Znova zadaj heslo" /></label>
+            <button class="primary-button" type="submit">Zaregistrovať sa <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <section class="portal" id="portal" hidden>
+      <header class="portal-bar">
+        <a class="brand" href="#top"><span class="brand-mark">HFS</span><span>IT ACADEMY</span></a>
+        <div class="portal-user">
+          <span id="user-badge">ŽIAK</span>
+          <button id="logout" type="button">Odhlásiť</button>
+        </div>
+      </header>
+
+      <main class="portal-content" id="student-dashboard">
+        <p class="eyebrow"><span></span> HFS HUB / SEZÓNA 01</p>
+        <h1>Ahoj, <span id="student-name">hráč</span>.</h1>
+        <div class="dashboard-grid">
+          <section class="mission-panel">
+            <p>AKTUÁLNA MISIA</p>
+            <h2>Postav checkpoint<br />v lava obby</h2>
+            <div class="mission-progress">
+              <span>Postup misie</span>
+              <b>3 / 5</b>
+              <i><em></em></i>
+            </div>
+            <button class="primary-button" id="enter-game" type="button">Vstúpiť na server <span aria-hidden="true">→</span></button>
+          </section>
+
+          <section class="schedule-panel">
+            <p>NAJBLIŽŠIE STRETNUTIE</p>
+            <h2>Štvrtok<br /><span>10:00 - 11:00</span></h2>
+            <div class="server-row"><span class="status-dot"></span><span>Súkromný server HFS</span><b>ONLINE</b></div>
+            <button class="secondary-button" type="button">Pozrieť kalendár</button>
+          </section>
+        </div>
+
+        <section class="progress-panel">
+          <p>TVÔJ POSTUP</p>
+          <div>
+            <strong>04</strong><span>dokončené misie</span>
+            <strong>280</strong><span>HFS XP</span>
+            <strong>02</strong><span>odomknuté odznaky</span>
+          </div>
+        </section>
+
+        <section class="lesson-guide">
+          <p class="eyebrow"><span></span> NÁVOD K HODINE</p>
+          <h2>Hodina trvá 1 hodinu, to znamená <strong>10:00 do 11:00</strong>.</h2>
+          <p class="guide-intro">Prvá hodina bude fungovať takto:</p>
+          <ul>
+            <li>Rozprávanie o programovaní a základných pojmoch v Roblox a Lua.</li>
+            <li>Ukážka jednoduchých skriptov a toho, ako funguje herný svet.</li>
+            <li>Práca na vlastnom projekte alebo misii v tíme.</li>
+            <li>Diskusia, otázky a zdieľanie nápadov medzi študentmi.</li>
+            <li>Krátke opakovanie a odmena za pokrok v hre.</li>
+          </ul>
+        </section>
+      </main>
+
+      <main class="portal-content owner-dashboard" id="owner-dashboard" hidden>
+        <p class="eyebrow"><span></span> OWNER CONSOLE / HFS</p>
+        <h1>Riadiace centrum.</h1>
+        <div class="owner-stats">
+          <section><span>AKTÍVNI HRÁČI</span><strong>12</strong><small><i class="status-dot"></i> live na serveri</small></section>
+          <section><span>DNES DOKONČENÉ MISIE</span><strong>27</strong><small>+8 oproti včerajšku</small></section>
+          <section><span>ČAKÁ NA SCHVÁLENIE</span><strong id="pending-count">0</strong><small>nové žiadosti</small></section>
+        </div>
+
+        <section class="request-panel">
+          <div class="table-heading">
+            <h2>Requesty na prihlásenie</h2>
+            <button class="secondary-button" type="button">Zobraziť všetky</button>
+          </div>
+          <div id="requests-list" class="requests-list" aria-live="polite"></div>
+        </section>
+
+        <section class="owner-table">
+          <div class="table-heading">
+            <h2>Server activity</h2>
+            <button class="secondary-button" type="button">Spravovať server</button>
+          </div>
+          <div class="table-row table-label"><span>HRÁČ</span><span>MISIA</span><span>STAV</span></div>
+          <div class="table-row"><span>Alex_Dev</span><span>Lava Obby</span><b class="complete">Hotovo</b></div>
+          <div class="table-row"><span>NinaBuilds</span><span>Lava Obby</span><b class="active">Pracuje</b></div>
+          <div class="table-row"><span>MatejCode</span><span>Script Quest</span><b class="active">Pracuje</b></div>
+        </section>
+      </main>
+    </section>
+
+    <div class="toast" id="toast" role="status">Roblox sa otvorí v novom okne po pripojení servera.</div>
+    <script src="app.js"></script>
+  </body>
+</html>
